@@ -2,7 +2,7 @@
 
 Objekta lapa (LV/EN/RU) pēc Vecāķu 205 parauga: statisks `index.html`, attēli `assets/`, fonti `fonts/`, karte `leaflet/`.
 
-Avots: arhitekta A. Lapiņa prezentācija 2014-04-30 (repo nav iekļauta). Numuru skaits (14): sudraba-arhitektura.lv.
+Avots: arhitekta A. Lapiņa prezentācija 2014-04-30 (repo nav iekļauta). Drona foto: no Helvija, 2026-12-18 (uzņemšanas datums nav zināms). Numuru skaits (14): sudraba-arhitektura.lv.
 
 ## Pirms publicēšanas
 - Noņemt `noindex` no `index.html`
