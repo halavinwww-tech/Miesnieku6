@@ -67,21 +67,22 @@
 html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
 body{font:400 1.0625rem/1.55 'Commissioner',system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
 img,svg{display:block;max-width:100%}img{height:auto}a{color:inherit}ul{list-style:none}
-h1,h2,h3,.n,.tel{font-family:var(--serif);font-weight:500;letter-spacing:-.015em;font-variant-numeric:lining-nums;text-wrap:balance}
-h1{font-size:clamp(2.5rem,4.5vw,3.9rem);line-height:1.06}
+h1,h2,h3,.n{font-family:var(--serif);font-weight:500;letter-spacing:-.015em;font-variant-numeric:lining-nums;text-wrap:balance}
+h1{font-size:clamp(2.5rem,4.2vw,3.6rem);line-height:1.08}
 h2{font-size:clamp(2.05rem,3.6vw,3.1rem);line-height:1.1}
 h3{font-size:1.2rem;line-height:1.25;margin-bottom:6px}
-figcaption{margin-top:12px;font-size:1rem;line-height:1.4}
+p{text-wrap:pretty}figcaption{margin-top:12px;font-size:.95rem;line-height:1.45;color:#4a5275;text-wrap:pretty}
+.hd p,.his>div>p,.cond p,.loc p,.contact p{font-size:1.125rem;line-height:1.6}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 header :focus-visible,.hero :focus-visible,.contact :focus-visible{outline-color:var(--peach)}
 .skip{position:absolute;left:-999px;top:0;background:#fff;padding:12px 18px;z-index:30}.skip:focus{left:12px;top:12px}
 header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px var(--pad);background:var(--blue);color:#fff}
-header a{text-decoration:none}.brand{font-weight:600;font-size:1.1rem;white-space:nowrap;padding:8px 0}
+header a{text-decoration:none}.brand{font-weight:600;font-size:1.1rem;white-space:nowrap;padding:8px 0;line-height:1.25}.brand .city{font:inherit}.brand .city::before{content:", "}@media(max-width:600px){.brand .city{display:block}.brand .city::before{content:none}}
 nav{display:flex;gap:34px}nav a{padding:10px 0;white-space:nowrap}nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px;text-decoration-color:var(--peach)}
 .lang{display:flex;gap:2px;margin-right:-11px}.lang button{font:inherit;color:#fff;background:none;border:0;min-width:44px;min-height:44px;cursor:pointer}
 .lang button.active{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px;text-decoration-color:var(--peach)}
-.hero{background:var(--blue);color:#fff;padding:clamp(28px,5vw,84px) var(--pad) clamp(32px,4vw,56px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px;align-items:center}
-.hero p{font-size:1.19rem;margin:24px 0 32px;max-width:34em}
+.hero{background:var(--blue);color:#fff;padding:clamp(28px,5vw,84px) var(--pad) clamp(32px,4vw,56px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,2fr);gap:40px;align-items:center}
+.hero p{font-size:1.19rem;margin-top:24px;max-width:28em}.hero .sale{margin:18px 0 32px;padding-top:18px;border-top:2px solid var(--peach);font-weight:500}
 .duo{display:grid;grid-template-columns:.9fr 1fr;gap:clamp(12px,3vw,40px);align-items:end}.duo svg{width:100%;height:auto}.duo img{width:100%;aspect-ratio:440/554;object-fit:cover}
 .btn{display:inline-block;background:var(--peach);color:var(--ink);font-weight:600;text-decoration:none;padding:16px 28px}.btn:hover{background:#fff}
 .facts{background:var(--peach);padding:0 var(--pad);display:grid;grid-template-columns:repeat(4,1fr)}
@@ -90,7 +91,7 @@ nav{display:flex;gap:34px}nav a{padding:10px 0;white-space:nowrap}nav a:hover{te
 .facts .note{grid-column:1/-1;border:0;border-top:1px solid var(--ink);padding:16px 0 20px;font-size:1rem}
 .note span{display:block;max-width:80ch}
 section{padding:clamp(56px,7.5vw,104px) var(--pad)}
-.hd{display:grid;grid-template-columns:1fr 1fr;gap:16px 64px;align-items:end;margin-bottom:clamp(26px,3.2vw,46px)}.hd p{max-width:38em}
+.hd{display:grid;grid-template-columns:1.2fr 1fr;gap:16px 64px;align-items:end;margin-bottom:clamp(26px,3.2vw,46px)}.hd p{max-width:38em}
 .his{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:64px;align-items:start}.his>div>p{margin-top:20px}
 .wings{margin-top:28px;border-top:2px solid var(--blue)}.wings li{display:grid;grid-template-columns:34px 1fr auto;gap:0 8px;padding:13px 0;border-bottom:1px solid var(--line)}.wings b{color:var(--blue);font-weight:600}.wings strong{font-weight:600;display:block}.wings small{font-size:.95rem;line-height:1.4;display:block}.wings em{font-style:normal;text-align:right;max-width:12em}
 .map{position:relative}.ov{position:absolute;inset:0;width:100%;height:100%}.his figure+figure{margin-top:32px}.his figure:last-child img{width:100%;max-width:472px}
@@ -101,29 +102,29 @@ section{padding:clamp(56px,7.5vw,104px) var(--pad)}
 .cond{background:var(--peach)}.cond .g{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.cond p{margin-top:18px;max-width:34em}.pics{display:grid;grid-template-columns:1fr 1fr;gap:16px}.pics img{width:100%;aspect-ratio:4/5;object-fit:cover}
 .loc{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:64px;align-items:center}.loc p{margin-top:20px}#map{height:440px;background:var(--lav);z-index:0}
 .contact{background:var(--ink);color:#fff;padding:0;display:grid;grid-template-columns:1fr minmax(0,36%)}.contact .in{padding:clamp(52px,6vw,84px) 24px clamp(40px,4vw,56px) max(24px,calc((100vw - 1296px)/2))}.contact img{width:100%;height:100%;min-height:280px;max-height:620px;object-fit:cover}.contact p{margin-top:18px;max-width:34em}
-.tel{display:inline-block;font-size:clamp(2.2rem,5vw,4.1rem);line-height:1.1;text-decoration:none;margin:26px 0 6px;white-space:nowrap}.mail{display:inline-block;font-size:1.3rem;padding:8px 0;text-underline-offset:5px;text-decoration-color:var(--peach)}.contact li{margin-top:4px}.contact ul{margin-top:18px}
+.contact .who{font-weight:600;margin:28px 0 6px}.contact ul{font-size:1.125rem}.contact li{display:flex;align-items:center;gap:14px;min-height:44px}.contact li svg{flex:none;width:22px;height:22px;color:var(--peach)}.contact li a{display:inline-block;padding:9px 0;text-underline-offset:5px;text-decoration-color:var(--peach)}
 footer{background:var(--ink);color:#fff;padding:26px var(--pad) 36px;border-top:1px solid #4a5275;font-size:.95rem}footer div{display:flex;flex-wrap:wrap;gap:4px 28px;justify-content:space-between}footer a{display:inline-block;padding:9px 0;text-underline-offset:4px}footer p{margin-top:12px;max-width:88ch}footer span:last-child{display:flex;gap:24px;flex-wrap:wrap}footer>div>span{align-self:center}
 @media(max-width:1100px){nav{gap:22px}}
 @media(max-width:980px){nav{display:none}}
 @media(max-width:1180px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}}
 @media(max-width:900px){nav{display:none}.hero,.hd,.his,.cond .g,.loc,.contact{grid-template-columns:minmax(0,1fr)}.hero,.his,.cond .g,.loc{gap:34px}.duo{max-width:560px}.facts{grid-template-columns:1fr 1fr;padding-block:14px}.facts li,.facts li:first-child{border:0;padding:18px 10px 18px 0}.tl{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid var(--blue);margin:34px 0 0 8px}.tl li{padding:0 0 28px 26px}.tl li:before{left:-9px;top:7px}.tl .n{font-size:1.8rem;margin-bottom:6px}.contact .in{padding-inline:24px}.contact img{max-height:320px}#map{height:360px}}
-@media(max-width:640px){:root{--pad:20px}.contact .in{padding-inline:20px}.hero p{font-size:1.06rem;margin:18px 0 26px}.dr,.sub{grid-template-columns:minmax(0,1fr);gap:28px}.sub{margin-top:34px}.dr img{padding:10px;height:auto;max-height:420px}.facts .note{padding:14px 0 10px}.ov circle{r:62px}.ov text{font-size:66px;transform:translateY(7px)}figcaption{font-size:.95rem}}
+@media(max-width:640px){:root{--pad:20px}.contact .in{padding-inline:20px}.hero p{font-size:1.06rem;margin-top:18px}.hero .sale{margin:14px 0 26px;padding-top:14px}.hd p,.his>div>p,.cond p,.loc p,.contact p{font-size:1.0625rem}.dr,.sub{grid-template-columns:minmax(0,1fr);gap:28px}.sub{margin-top:34px}.dr img{padding:10px;height:auto;max-height:420px}.facts .note{padding:14px 0 10px}.ov circle{r:62px}.ov text{font-size:66px;transform:translateY(7px)}figcaption{font-size:.95rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header id="top">
-  <a class="brand" href="#top">Miesnieku iela 6</a>
+  <a class="brand" href="#top">Miesnieku iela 6<span class="city" data-i18n="brand.city">Rīga, Latvija</span></a>
   <nav><a href="#history" data-i18n="nav.history">Vēsture</a><a href="#vision" data-i18n="nav.vision">Iecere</a><a href="#status" data-i18n="nav.status">Projekta gaita</a><a href="#location" data-i18n="nav.location">Atrašanās vieta</a><a href="#contact" data-i18n="nav.contact">Kontakti</a></nav>
   <div class="lang"><button type="button" data-lang="lv" class="active" aria-pressed="true">LV</button><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div>
 </header>
 <main>
 <div class="hero">
-  <div><h1 data-i18n="hero.title">17. gadsimta nams pie Doma baznīcas</h1><p data-i18n="hero.lead">Vēsturiska ēka ar pieciem korpusiem un diviem pagalmiem. Īpašumu plānots pārdot kā apartviesnīcu vai dzīvokļu namu, kurā varētu būt 15–20 dzīvokļi. Iespējama arī investora piesaiste.</p><a href="#contact" class="btn" data-i18n="hero.cta1">Vienoties par apskati</a></div>
+  <div><h1 data-i18n="hero.title">17. gadsimta nams pie Doma baznīcas</h1><p data-i18n="hero.lead">Vēsturiska ēka ar pieciem korpusiem un diviem pagalmiem.</p><p class="sale" data-i18n="hero.sale">Īpašumu plānots pārdot kā apartviesnīcu vai dzīvokļu namu, kurā varētu būt 15–⁠20 dzīvokļi. Iespējama arī investora piesaiste.</p><a href="#contact" class="btn" data-i18n="hero.cta1">Vienoties par apskati</a></div>
   <div class="duo"><svg aria-hidden="true" class="fac" viewBox="596 414 538 752" fill="none" stroke="currentColor" stroke-linejoin="round"><path d="M657 712L657 580L672 446L1058 446L1073 580L1073 712Z" fill="#3f66b8" stroke-width="3"/><path d="M660 462L1070 462" stroke-width="0.6"/><path d="M660 478L1070 478" stroke-width="0.6"/><path d="M660 494L1070 494" stroke-width="0.6"/><path d="M660 510L1070 510" stroke-width="0.6"/><path d="M660 526L1070 526" stroke-width="0.6"/><path d="M660 542L1070 542" stroke-width="0.6"/><path d="M660 558L1070 558" stroke-width="0.6"/><path d="M660 590L1070 590" stroke-width="0.6"/><path d="M660 606L1070 606" stroke-width="0.6"/><path d="M660 622L1070 622" stroke-width="0.6"/><path d="M660 638L1070 638" stroke-width="0.6"/><path d="M660 654L1070 654" stroke-width="0.6"/><path d="M660 670L1070 670" stroke-width="0.6"/><path d="M660 686L1070 686" stroke-width="0.6"/><path d="M660 702L1070 702" stroke-width="0.6"/><rect x="650" y="574" width="430" height="9" fill="#234a9c" stroke-width="2"/><rect x="720" y="425" width="32" height="40" fill="#234a9c" stroke-width="2"/><circle cx="737" cy="522" r="20" fill="#234a9c"/><path d="M717 522H757M737 502V542" stroke-width="1.4"/><circle cx="862" cy="498" r="20" fill="#234a9c"/><path d="M842 498H882M862 478V518" stroke-width="1.4"/><circle cx="990" cy="522" r="20" fill="#234a9c"/><path d="M970 522H1010M990 502V542" stroke-width="1.4"/><path d="M693 602L737 584L781 602Z" fill="#234a9c"/><rect x="705.0" y="601" width="64" height="76" fill="#234a9c" stroke-width="2"/><rect x="712.0" y="608" width="50" height="62" fill="none" stroke-width="2"/><path d="M737 608L737 670" stroke-width="1.6"/><path d="M712.0 630.32L762.0 630.32" stroke-width="1.6"/><rect x="700.0" y="677" width="74" height="6" fill="#234a9c" stroke-width="1.6"/><path d="M946 602L990 584L1034 602Z" fill="#234a9c"/><rect x="958.0" y="601" width="64" height="76" fill="#234a9c" stroke-width="2"/><rect x="965.0" y="608" width="50" height="62" fill="none" stroke-width="2"/><path d="M990 608L990 670" stroke-width="1.6"/><path d="M965.0 630.32L1015.0 630.32" stroke-width="1.6"/><rect x="953.0" y="677" width="74" height="6" fill="#234a9c" stroke-width="1.6"/><rect x="657" y="712" width="416" height="446" fill="#234a9c" stroke-width="3"/><rect x="650" y="706" width="430" height="10" fill="#234a9c" stroke-width="2"/><path d="M785 708L862 645L939 708Z" fill="#234a9c"/><rect x="701.0" y="723" width="72" height="94" fill="#234a9c" stroke-width="2"/><rect x="708.0" y="730" width="58" height="80" fill="none" stroke-width="2"/><path d="M737 730L737 810" stroke-width="1.6"/><path d="M708.0 758.8L766.0 758.8" stroke-width="1.6"/><rect x="696.0" y="817" width="82" height="6" fill="#234a9c" stroke-width="1.6"/><rect x="826.0" y="723" width="72" height="94" fill="#234a9c" stroke-width="2"/><rect x="833.0" y="730" width="58" height="80" fill="none" stroke-width="2"/><path d="M862 730L862 810" stroke-width="1.6"/><path d="M833.0 758.8L891.0 758.8" stroke-width="1.6"/><rect x="821.0" y="817" width="82" height="6" fill="#234a9c" stroke-width="1.6"/><rect x="954.0" y="723" width="72" height="94" fill="#234a9c" stroke-width="2"/><rect x="961.0" y="730" width="58" height="80" fill="none" stroke-width="2"/><path d="M990 730L990 810" stroke-width="1.6"/><path d="M961.0 758.8L1019.0 758.8" stroke-width="1.6"/><rect x="949.0" y="817" width="82" height="6" fill="#234a9c" stroke-width="1.6"/><rect x="701.0" y="843" width="72" height="94" fill="#234a9c" stroke-width="2"/><rect x="708.0" y="850" width="58" height="80" fill="none" stroke-width="2"/><path d="M737 850L737 930" stroke-width="1.6"/><path d="M708.0 878.8L766.0 878.8" stroke-width="1.6"/><rect x="696.0" y="937" width="82" height="6" fill="#234a9c" stroke-width="1.6"/><rect x="826.0" y="843" width="72" height="94" fill="#234a9c" stroke-width="2"/><rect x="833.0" y="850" width="58" height="80" fill="none" stroke-width="2"/><path d="M862 850L862 930" stroke-width="1.6"/><path d="M833.0 878.8L891.0 878.8" stroke-width="1.6"/><rect x="821.0" y="937" width="82" height="6" fill="#234a9c" stroke-width="1.6"/><rect x="954.0" y="843" width="72" height="94" fill="#234a9c" stroke-width="2"/><rect x="961.0" y="850" width="58" height="80" fill="none" stroke-width="2"/><path d="M990 850L990 930" stroke-width="1.6"/><path d="M961.0 878.8L1019.0 878.8" stroke-width="1.6"/><rect x="949.0" y="937" width="82" height="6" fill="#234a9c" stroke-width="1.6"/><rect x="701.0" y="993" width="72" height="94" fill="#234a9c" stroke-width="2"/><rect x="708.0" y="1000" width="58" height="80" fill="none" stroke-width="2"/><path d="M737 1000L737 1080" stroke-width="1.6"/><path d="M708.0 1028.8L766.0 1028.8" stroke-width="1.6"/><rect x="696.0" y="1087" width="82" height="6" fill="#234a9c" stroke-width="1.6"/><rect x="954.0" y="993" width="72" height="94" fill="#234a9c" stroke-width="2"/><rect x="961.0" y="1000" width="58" height="80" fill="none" stroke-width="2"/><path d="M990 1000L990 1080" stroke-width="1.6"/><path d="M961.0 1028.8L1019.0 1028.8" stroke-width="1.6"/><rect x="949.0" y="1087" width="82" height="6" fill="#234a9c" stroke-width="1.6"/><path d="M822 838Q862 800 902 838Z" fill="#234a9c"/><rect x="657" y="978" width="416" height="9" fill="#234a9c" stroke-width="2"/><rect x="657" y="1110" width="416" height="48" fill="#234a9c" stroke-width="2"/><rect x="657" y="716" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="657" y="740" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="657" y="764" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="657" y="788" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="657" y="812" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="657" y="836" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="657" y="860" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="657" y="884" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="657" y="908" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="657" y="932" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="657" y="956" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="657" y="980" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="657" y="1004" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="657" y="1028" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="657" y="1052" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="657" y="1076" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="657" y="1100" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="716" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="740" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="764" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="788" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="812" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="836" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="860" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="884" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="908" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="932" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="956" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="980" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="1004" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="1028" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="1052" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="1076" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="1053" y="1100" width="20" height="24" fill="none" stroke-width="1.2"/><rect x="806" y="955" width="112" height="14" fill="#234a9c" stroke-width="2"/><rect x="812" y="969" width="16" height="141" fill="#234a9c" stroke-width="2"/><rect x="896" y="969" width="16" height="141" fill="#234a9c" stroke-width="2"/><path d="M832 1110V1020A30 30 0 0 1 892 1020V1110Z" fill="#3f66b8"/><path d="M832 1022H892M862 992V1110" stroke-width="1.6"/><rect x="826" y="1110" width="72" height="16" fill="#234a9c" stroke-width="1.6"/><rect x="818" y="1126" width="88" height="16" fill="#234a9c" stroke-width="1.6"/><rect x="810" y="1142" width="104" height="16" fill="#234a9c" stroke-width="1.6"/><rect x="708" y="1124" width="52" height="24" fill="none" stroke-width="1.6"/><rect x="965" y="1124" width="52" height="24" fill="none" stroke-width="1.6"/><path d="M600 1158L1130 1158" stroke-width="4"/></svg><img src="assets/street-vision.jpg" width="528" height="664" fetchpriority="high" data-i18n-alt="hero.cap" alt="Miesnieku ielas fasādes iecere. Artūra Lapiņa akvarelis, 2014" /></div>
 </div>
 <ul class="facts">
-  <li><span class="n" data-i18n="num.v2">1158 m²</span><span data-i18n="num.s2">projektētā platība (2006)</span></li><li><span class="n">6</span><span data-i18n="num.s3">stāvi projektā (2006)</span></li><li><span class="n">15–20</span><span data-i18n="num.s4">iespējamie dzīvokļi</span></li><li><span class="n">2</span><span data-i18n="num.s5">iekšpagalmi</span></li>
+  <li><span class="n" data-i18n="num.v2">1158 m²</span><span data-i18n="num.s2">projektētā platība (2006)</span></li><li><span class="n">6</span><span data-i18n="num.s3">stāvi projektā (2006)</span></li><li><span class="n">15–⁠20</span><span data-i18n="num.s4">iespējamie dzīvokļi</span></li><li><span class="n">2</span><span data-i18n="num.s5">iekšpagalmi</span></li>
   <li class="note"><span data-i18n="num.text">Platība un stāvu skaits ir no 2006. gada viesu mājas projekta. Dzīvokļu skaits ir īpašnieka novērtējums, tam vēl nav izstrādāts projekts.</span></li>
 </ul>
 <section id="history"><div class="his">
@@ -140,7 +141,7 @@ footer{background:var(--ink);color:#fff;padding:26px var(--pad) 36px;border-top:
   <div class="dr"><figure><img src="assets/section.jpg" width="679" height="677" loading="lazy" data-i18n-alt="prj.c2" alt="Šķērsgriezums caur pagalmiem" /><figcaption data-i18n="prj.c2">Šķērsgriezums caur pagalmiem</figcaption></figure><figure><img src="assets/plan.jpg" width="470" height="557" loading="lazy" data-i18n-alt="prj.c3" alt="1. stāva plāns: zāle, atpūtas telpa un numurs (2014)" /><figcaption data-i18n="prj.c3">1. stāva plāns: zāle, atpūtas telpa un numurs (2014)</figcaption></figure><figure><img src="assets/facade.jpg" width="579" height="480" loading="lazy" data-i18n-alt="prj.c1" alt="Miesnieku ielas fasāde. Nr. 6 pa labi" /><figcaption data-i18n="prj.c1">Miesnieku ielas fasāde. Nr. 6 pa labi</figcaption></figure><figure><img src="assets/model-1.jpg" width="322" height="443" loading="lazy" data-i18n-alt="prj.c4" alt="Projekta makets" /><figcaption data-i18n="prj.c4">Projekta makets</figcaption></figure></div>
 </section>
 <section id="status"><h2 data-i18n="st.title">Kas jau ir paveikts</h2>
-  <ol class="tl" style="list-style:none"><li><span class="n">2005</span><h3 data-i18n="st.h1">Skiču priekšlikums atbalstīts</h3><p data-i18n="st.p1">Padome pārbūves skiču priekšlikumu atbalstīja ar 8 balsīm par un nevienu pret, lūdzot pievērst uzmanību jumta ainavai.</p></li><li><span class="n">2006</span><h3 data-i18n="st.h2">Skiču projekts saskaņots būvvaldē</h3><p data-i18n="st.p2">Rīgas pilsētas būvvalde saskaņoja viesu mājas projektu: 6 stāvi, 1158 m².</p></li><li><span class="n">2007</span><h3 data-i18n="st.h3">Saskaņots tehniskā projekta stadijā</h3><p data-i18n="st.p3">Saskaņojumu deva Valsts kultūras pieminekļu aizsardzības inspekcija.</p></li><li><span class="n">2014</span><h3 data-i18n="st.h4">Viesnīcas iecere</h3><p data-i18n="st.p4">Atjaunota iecere, tehniskā stāvokļa apsekojums un pamatu pastiprināšanas risinājums.</p></li><li><span class="n" data-i18n="st.y5">Tagad</span><h3 data-i18n="st.h5">Pārdošana vai investors</h3><p data-i18n="st.p5">Esošie tehniskie risinājumi būs jāpilnveido atbilstoši jaunajam attīstības virzienam, atkārtoti saskaņojot nepieciešamās izmaiņas.</p></li></ol>
+  <ol class="tl" style="list-style:none"><li><span class="n">2005</span><h3 data-i18n="st.h1">Skiču priekšlikums atbalstīts</h3><p data-i18n="st.p1">Padome pārbūves skiču priekšlikumu atbalstīja ar 8 balsīm par un nevienu pret, lūdzot pievērst uzmanību jumta ainavai.</p></li><li><span class="n">2006</span><h3 data-i18n="st.h2">Skiču projekts saskaņots būvvaldē</h3><p data-i18n="st.p2">Rīgas pilsētas būvvalde saskaņoja viesu mājas projektu: 6 stāvi, 1158 m².</p></li><li><span class="n">2007</span><h3 data-i18n="st.h3">Saskaņots tehniskā projekta stadijā</h3><p data-i18n="st.p3">Saskaņojumu deva Valsts kultūras pieminekļu aizsardzības inspekcija.</p></li><li><span class="n">2014</span><h3 data-i18n="st.h4">Viesnīcas iecere</h3><p data-i18n="st.p4">Atjaunota iecere, tehniskā stāvokļa apsekojums un pamatu pastiprināšanas risinājums.</p></li><li><span class="n" data-i18n="st.y5">Tagad</span><h3 data-i18n="st.h5">Pārdošana vai investors</h3><p data-i18n="st.p5">Esošie tehniskie risinājumi būs jāpilnveido atbilstoši jaunajam attīstības virzienam, atkārtoti saskaņojot nepieciešamās izmaiņas.</p></li></ol>
 </section>
 <section id="condition" class="cond"><div class="g">
   <div><h2 data-i18n="con2.title">Ēkai vajadzīga pamatīga atjaunošana</h2><p data-i18n="con2.p1">2014. gada apsekojumā konstatētas caurejošas plaisas mūrī, mitruma un sala bojājumi un mūra izdrupumi pagalmu fasādēs.</p><p data-i18n="con2.p3">Drona fotogrāfijās redzama arī jumta seguma korozija.</p><p data-i18n="con2.p2">2014. gadā izstrādāts arī pamatu pastiprināšanas risinājums. Pašreizējais stāvoklis jānovērtē klātienē.</p></div>
@@ -148,8 +149,7 @@ footer{background:var(--ink);color:#fff;padding:26px var(--pad) 36px;border-top:
 </div></section>
 <section id="location"><div class="loc"><div><h2 data-i18n="loc.title">Klusa iela Vecrīgas sirdī</h2><p data-i18n="loc.text">Miesnieku iela atrodas kvartālā uz ziemeļrietumiem no Doma baznīcas. Doma laukums ir dažu minūšu gājienā. Rīgas vēsturiskais centrs ir iekļauts UNESCO Pasaules mantojuma sarakstā.</p></div><div id="map" role="region" data-i18n-aria="loc.map" aria-label="Karte: Miesnieku iela 6, Rīga"></div></div></section>
 <section id="contact" class="contact">
-  <div class="in"><h2 data-i18n="con.title">Parunāsim par Miesnieku ielu 6</h2><p data-i18n="con.lead">Zvaniet vai rakstiet, lai uzzinātu vairāk par ēku, projektu, iegādes vai investīciju iespējām vai vienotos par apskati.</p><a class="tel" href="tel:+37129205417">+371 29 205 417</a><br><a class="mail" href="mailto:info@miesnieku6.lv">info@miesnieku6.lv</a>
-  <ul><li><span data-i18n="con.person">Aleksejs Halavins</span></li><li><span data-i18n="con.addr">Miesnieku iela 6, Rīga, LV-1050</span></li></ul></div>
+  <div class="in"><h2 data-i18n="con.title">Parunāsim par Miesnieku ielu 6</h2><p data-i18n="con.lead">Zvaniet vai rakstiet, lai uzzinātu vairāk par ēku, projektu, iegādes vai investīciju iespējām vai vienotos par apskati.</p><p class="who"><span data-i18n="con.label">Kontaktpersona</span>: <span data-i18n="con.person">Aleksejs Halavins</span></p><ul><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+37129205417">+371 29 205 417</a></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><a href="mailto:info@miesnieku6.lv">info@miesnieku6.lv</a></li><li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg><a href="#location" data-i18n="con.addr">Miesnieku iela 6, Rīga, LV-1050</a></li></ul></div>
   <img src="assets/court-vision.jpg" width="504" height="662" loading="lazy" data-i18n-alt="vis.p2v" alt="Pagalma korpuss ar jaunu jumta izbūvi" />
 </section>
 </main>
@@ -164,11 +164,12 @@ const I18N = {
   "nav.location": "Atrašanās vieta",
   "nav.contact": "Kontakti",
   "hero.title": "17. gadsimta nams pie Doma baznīcas",
-  "hero.lead": "Vēsturiska ēka ar pieciem korpusiem un diviem pagalmiem. Īpašumu plānots pārdot kā apartviesnīcu vai dzīvokļu namu, kurā varētu būt 15–20 dzīvokļi. Iespējama arī investora piesaiste.",
+  "hero.lead": "Vēsturiska ēka ar pieciem korpusiem un diviem pagalmiem.",
+  "hero.sale": "Īpašumu plānots pārdot kā apartviesnīcu vai dzīvokļu namu, kurā varētu būt 15–⁠20 dzīvokļi. Iespējama arī investora piesaiste.",
   "hero.cta1": "Vienoties par apskati",
   "hero.cap": "Miesnieku ielas fasādes iecere. Artūra Lapiņa akvarelis, 2014",
   "num.text": "Platība un stāvu skaits ir no 2006. gada viesu mājas projekta. Dzīvokļu skaits ir īpašnieka novērtējums, tam vēl nav izstrādāts projekts.",
-  "num.v2": "1158 m²",
+  "num.v2": "1158 m²",
   "num.s2": "projektētā platība (2006)",
   "num.s3": "stāvi projektā (2006)",
   "num.s4": "iespējamie dzīvokļi",
@@ -206,7 +207,7 @@ const I18N = {
   "st.h1": "Skiču priekšlikums atbalstīts",
   "st.p1": "Padome pārbūves skiču priekšlikumu atbalstīja ar 8 balsīm par un nevienu pret, lūdzot pievērst uzmanību jumta ainavai.",
   "st.h2": "Skiču projekts saskaņots būvvaldē",
-  "st.p2": "Rīgas pilsētas būvvalde saskaņoja viesu mājas projektu: 6 stāvi, 1158 m².",
+  "st.p2": "Rīgas pilsētas būvvalde saskaņoja viesu mājas projektu: 6 stāvi, 1158 m².",
   "st.h3": "Saskaņots tehniskā projekta stadijā",
   "st.p3": "Saskaņojumu deva Valsts kultūras pieminekļu aizsardzības inspekcija.",
   "st.h4": "Viesnīcas iecere",
@@ -222,12 +223,14 @@ const I18N = {
   "loc.text": "Miesnieku iela atrodas kvartālā uz ziemeļrietumiem no Doma baznīcas. Doma laukums ir dažu minūšu gājienā. Rīgas vēsturiskais centrs ir iekļauts UNESCO Pasaules mantojuma sarakstā.",
   "con.title": "Parunāsim par Miesnieku ielu 6",
   "con.lead": "Zvaniet vai rakstiet, lai uzzinātu vairāk par ēku, projektu, iegādes vai investīciju iespējām vai vienotos par apskati.",
+  "con.label": "Kontaktpersona",
   "con.person": "Aleksejs Halavins",
   "con.addr": "Miesnieku iela 6, Rīga, LV-1050",
   "foot.rights": "© 2026 Miesnieku iela 6",
   "foot.privacy": "Privātuma politika",
   "foot.top": "Atpakaļ uz augšu ↑",
   "foot.legal": "Ēkas īpašnieks: SIA “Miesnieku 6”, reģ. Nr. 40103649773. Arhitektūras iecere, rasējumi un akvareļi: Artūrs Lapiņš arhitekts, Sudraba Arhitektūra. Lapas informācijai ir informatīvs raksturs, un tā nav saistošs piedāvājums.",
+  "brand.city": "Rīga, Latvija",
   "meta.title": "Miesnieku iela 6 — vēsturiska ēka Vecrīgā",
   "num.s5": "iekšpagalmi",
   "his.gy": "17. gs. daļas, 1780. gadi",
@@ -243,12 +246,13 @@ const I18N = {
   "nav.status": "Timeline",
   "nav.location": "Location",
   "nav.contact": "Contact",
-  "hero.title": "A 17th-century house beside Riga Cathedral",
-  "hero.lead": "A historic building of five wings and two courtyards. The property is planned for sale as an aparthotel or an apartment building that could hold 15–20 apartments. Bringing in an investor is also an option.",
+  "hero.title": "A 17th-⁠century house beside Riga Cathedral",
+  "hero.lead": "A historic building of five wings and two courtyards.",
+  "hero.sale": "The property is planned for sale as an aparthotel or an apartment building that could hold 15–⁠20 apartments. Bringing in an investor is also an option.",
   "hero.cta1": "Arrange a viewing",
   "hero.cap": "Vision for the Miesnieku iela façade. Watercolour by Artūrs Lapiņš, 2014",
   "num.text": "Floor area and storeys come from the 2006 guest house design. The number of apartments is the owner’s estimate and has not been designed yet.",
-  "num.v2": "1,158 m²",
+  "num.v2": "1,158 m²",
   "num.s2": "designed floor area (2006)",
   "num.s3": "storeys in the design (2006)",
   "num.s4": "possible apartments",
@@ -286,7 +290,7 @@ const I18N = {
   "st.h1": "Sketch proposal supported",
   "st.p1": "The council supported the sketch proposal by 8 votes to none, asking for care with the roofscape.",
   "st.h2": "Sketch design approved by the building board",
-  "st.p2": "The Riga City Building Board approved the design for a guest house: 6 storeys, 1,158 m².",
+  "st.p2": "The Riga City Building Board approved the design for a guest house: 6 storeys, 1,158 m².",
   "st.h3": "Approved at technical design stage",
   "st.p3": "Approval came from the State Inspection for Heritage Protection.",
   "st.h4": "Hotel vision",
@@ -302,12 +306,14 @@ const I18N = {
   "loc.text": "Miesnieku iela lies in the block north-west of Riga Cathedral, a few minutes’ walk from Dome Square. The Historic Centre of Riga is a UNESCO World Heritage Site.",
   "con.title": "Let’s talk about Miesnieku iela 6",
   "con.lead": "Call or write to find out more about the building, the design, buying the property or investing in it, or to arrange a viewing.",
+  "con.label": "Contact person",
   "con.person": "Aleksejs Halavins",
   "con.addr": "Miesnieku iela 6, Riga, LV-1050, Latvia",
   "foot.rights": "© 2026 Miesnieku iela 6",
   "foot.privacy": "Privacy policy",
   "foot.top": "Back to top ↑",
   "foot.legal": "Building owner: SIA “Miesnieku 6”, reg. No. 40103649773. Architectural design, drawings and watercolours: Artūrs Lapiņš arhitekts, Sudraba Arhitektūra. This page is for information only and is not a binding offer.",
+  "brand.city": "Riga, Latvia",
   "meta.title": "Miesnieku iela 6 — historic building in Old Riga",
   "num.s5": "courtyards",
   "his.gy": "17th-c. parts, 1780s",
@@ -324,7 +330,8 @@ const I18N = {
   "nav.location": "Расположение",
   "nav.contact": "Контакты",
   "hero.title": "Дом XVII века у Домского собора",
-  "hero.lead": "Историческое здание из пяти корпусов с двумя дворами. Объект планируется продать как апарт-отель или жилой дом, где может разместиться 15–20 квартир. Возможно и привлечение инвестора.",
+  "hero.lead": "Историческое здание из пяти корпусов с двумя дворами.",
+  "hero.sale": "Объект планируется продать как апарт-отель или жилой дом, где может разместиться 15–⁠20 квартир. Возможно и привлечение инвестора.",
   "hero.cta1": "Договориться об осмотре",
   "hero.cap": "Концепция фасада по улице Miesnieku. Акварель Artūrs Lapiņš, 2014",
   "num.text": "Площадь и этажность взяты из проекта гостевого дома 2006 года. Число квартир — оценка собственника, проект под него ещё не разработан.",
@@ -382,12 +389,14 @@ const I18N = {
   "loc.text": "Улица Miesnieku расположена в квартале к северо-западу от Домского собора, в нескольких минутах ходьбы от Домской площади. Исторический центр Риги включён в список Всемирного наследия ЮНЕСКО.",
   "con.title": "Поговорим о Miesnieku iela 6",
   "con.lead": "Позвоните или напишите, чтобы узнать больше о здании, проекте, условиях покупки или инвестирования или договориться об осмотре.",
+  "con.label": "Контактное лицо",
   "con.person": "Aleksejs Halavins",
   "con.addr": "Miesnieku iela 6, Рига, LV-1050, Латвия",
   "foot.rights": "© 2026 Miesnieku iela 6",
   "foot.privacy": "Политика конфиденциальности",
   "foot.top": "Наверх ↑",
   "foot.legal": "Владелец здания: SIA “Miesnieku 6”, рег. № 40103649773. Архитектурная концепция, чертежи и акварели: Artūrs Lapiņš arhitekts, Sudraba Arhitektūra. Информация на странице носит справочный характер и не является обязывающим предложением.",
+  "brand.city": "Рига, Латвия",
   "meta.title": "Miesnieku iela 6 — историческое здание в Старой Риге",
   "num.s5": "внутренних двора",
   "his.gy": "части XVII в., 1780-е",
