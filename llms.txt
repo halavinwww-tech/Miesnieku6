@@ -1,10 +1,20 @@
-# Miesnieku iela 6 — Vecrīga, Rīga
+# Miesnieku iela 6 — vēsturiska ēka Vecrīgā
 
-> Objekta apraksts tiks papildināts pēc avota materiālu saņemšanas.
+> Vēsturiska ēka ar pieciem korpusiem Vecrīgā, uz ziemeļrietumiem no Doma baznīcas. Izstrādāta iecere pārbūvei viesnīcas vajadzībām.
 
 ## Objekta parametri
 - Adrese: Miesnieku iela 6, Vecrīga, Rīga, LV-1050, Latvija
 - Koordinātas: 56.949631, 24.103447
+- Vecums: senākās daļas 17. gs.; galvenā ēka 1780. gadi; C korpuss 1806; D korpuss 1828
+- Projektētā platība (2006. gada projekts): 1158 m², 6 stāvi
+- Viesnīcas iecere: 14 numuri (Artūrs Lapiņš arhitekts, Sudraba Arhitektūra)
+
+## Projekta gaita
+- 2005: skiču priekšlikums atbalstīts padomes sēdē (8 par, 0 pret)
+- 2006: skiču projekts saskaņots Rīgas pilsētas būvvaldē
+- 2007: Valsts kultūras pieminekļu aizsardzības inspekcijas saskaņojums tehniskā projekta stadijā
+- 2014: atjaunota iecere, tehniskā stāvokļa apsekojums, pamatu pastiprināšanas risinājums
+- Iepriekšējo saskaņojumu spēkā esamība jāpārbauda no jauna
 
 ## Kontakti
 - Kontaktpersona: Aleksejs Halavins
