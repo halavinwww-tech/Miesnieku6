@@ -8,27 +8,27 @@
 <meta name="robots" content="noindex" />
 <link rel="stylesheet" href="fonts/fonts.css" />
 <style>
-:root{--sand:#c8a56b;--sand-dark:#a8834a;--ink:#232019;--ink-soft:#5b554b;--paper:#faf7f2;--paper-2:#f1ece3;--line:rgba(35,32,25,.12)}
+:root{--sand:#f2b8a0;--sand-dark:#234a9c;--ink:#1c2340;--ink-soft:#1c2340;--paper:#fff;--paper-2:#e6e0ec;--line:#b9b3c8}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65;-webkit-font-smoothing:antialiased}
-h1,h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.1}
+body{font-family:'Commissioner',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:'Literata',Georgia,serif;font-weight:500;line-height:1.1}
 a{color:var(--sand-dark);text-decoration:none}
 a:hover{text-decoration:underline}
-header{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:16px 28px;background:rgba(250,247,242,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.brand{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:600;color:var(--ink)}
-.brand b{color:var(--sand)}
-.lang{display:flex;gap:2px;border:1px solid var(--line);border-radius:40px;padding:3px}
-.lang button{background:none;border:none;cursor:pointer;font:inherit;font-size:.72rem;font-weight:600;letter-spacing:.06em;color:var(--ink-soft);padding:5px 11px;border-radius:40px;transition:all .25s}
-.lang button.active{background:var(--sand);color:#fff}
+header{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:16px 28px;background:#234a9c;border-bottom:1px solid var(--line)}
+.brand{font-weight:600;font-size:1.1rem;color:#fff}
+.brand b{font-weight:600}
+.lang{display:flex;gap:2px}
+.lang button{font:inherit;color:#fff;background:none;border:0;min-width:44px;min-height:44px;cursor:pointer}
+.lang button.active{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px;text-decoration-color:var(--sand)}
 .wrap{max-width:760px;margin:0 auto;padding:60px 28px 90px}
-.eyebrow{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--sand-dark);font-weight:600;margin-bottom:14px}
+.eyebrow{font-weight:600;color:var(--sand-dark);margin-bottom:14px}
 h1{font-size:clamp(2rem,5vw,3rem);margin-bottom:10px}
 .updated{color:var(--ink-soft);font-size:.9rem;margin-bottom:40px}
 h2{font-size:1.4rem;margin:34px 0 10px}
 p{margin-bottom:12px;color:var(--ink-soft)}
 ul{margin:0 0 12px 20px;color:var(--ink-soft)}
 li{margin-bottom:6px}
-.note{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:16px 20px;font-size:.9rem;margin:24px 0}
+.note{background:var(--paper-2);border:1px solid var(--line);border-radius:0;padding:16px 20px;font-size:.9rem;margin:24px 0}
 .back{display:inline-block;margin-top:40px;font-weight:600;letter-spacing:.04em}
 .lang-block{display:none}
 .lang-block.show{display:block}
@@ -51,17 +51,17 @@ li{margin-bottom:6px}
 <div class="lang-block show" data-block="lv">
   <div class="eyebrow">Miesnieku iela 6</div>
   <h1>Privātuma politika</h1>
-  <div class="updated">Pēdējoreiz atjaunināts: 2026. gada 25. septembris</div>
+  <div class="updated">Pēdējoreiz atjaunināts: 2026. gada 18. decembris</div>
 
   <h2>1. Pārzinis</h2>
-  <p>Šo tīmekļa vietni un projektu “Miesnieku iela 6” pārvalda [SIA — precizējams] (adrese: Miesnieku iela 6, Rīga, LV-1050, Latvija; reģistrācijas numurs precizējams). Jautājumos par datu apstrādi rakstiet: <a href="mailto:[e-pasts — precizējams]">[e-pasts — precizējams]</a> vai kontaktpersonai Aleksejam Halavinam, tālr. +371 29 205 417.</p>
+  <p>Šo tīmekļa vietni un projektu “Miesnieku iela 6” pārvalda SIA “Miesnieku 6” (reģistrācijas Nr. 40103649773). Jautājumos par datu apstrādi rakstiet: <a href="mailto:info@miesnieku6.lv">info@miesnieku6.lv</a> vai kontaktpersonai Aleksejam Halavinam, tālr. +371 29 205 417.</p>
 
   <h2>2. Kādus datus mēs vācam</h2>
-  <p>Aizpildot saziņas formu, mēs saņemam jūsu norādīto informāciju: vārdu un uzvārdu, e-pasta adresi, tālruņa numuru (ja norādīts) un ziņas saturu.</p>
+  <p>Kad jūs mums zvanāt vai rakstāt, mēs saņemam jūsu norādīto informāciju: vārdu un uzvārdu, e-pasta adresi, tālruņa numuru (ja norādīts) un ziņas saturu.</p>
 
   <h2>3. Kādam nolūkam mēs apstrādājam datus</h2>
   <ul>
-    <li>atbildēt uz jūsu pieprasījumu un nosūtīt projekta investīciju memorandu;</li>
+    <li>atbildēt uz jūsu pieprasījumu un nosūtīt informāciju par projektu;</li>
     <li>vienoties par tikšanos vai prezentāciju;</li>
     <li>uzturēt saziņu par projektu.</li>
   </ul>
@@ -73,12 +73,12 @@ li{margin-bottom:6px}
   <p>Datus glabājam tik ilgi, cik nepieciešams saziņai, un ne ilgāk kā 24 mēnešus pēc pēdējās saziņas, ja vien normatīvie akti neparedz citādi.</p>
 
   <h2>6. Datu nodošana</h2>
-  <p>Saziņas formas datus mūsu vārdā apstrādā tīmekļa formas pakalpojuma sniedzējs un vietnes mitināšanas pakalpojums (datu apstrādātāji). Mēs nepārdodam jūsu datus un nenododam tos trešajām personām mārketinga nolūkos.</p>
+  <p>E-pasta saraksti un vietnes darbību mūsu vārdā nodrošina e-pasta un vietnes mitināšanas pakalpojumu sniedzēji (datu apstrādātāji). Mēs nepārdodam jūsu datus un nenododam tos trešajām personām mārketinga nolūkos. Karti lapā nodrošina OpenStreetMap; to ielādējot, OpenStreetMap serveri saņem jūsu IP adresi.</p>
 
   <div class="note">Vietne neizmanto izsekošanas vai mārketinga sīkdatnes. Jūsu izvēlētā valoda tiek saglabāta pārlūkā (localStorage) tikai ērtībai.</div>
 
   <h2>7. Jūsu tiesības</h2>
-  <p>Jums ir tiesības piekļūt saviem datiem, tos labot vai dzēst, ierobežot vai iebilst pret apstrādi un uz datu pārnesamību. Lai īstenotu šīs tiesības, rakstiet <a href="mailto:[e-pasts — precizējams]">[e-pasts — precizējams]</a>. Jums ir arī tiesības iesniegt sūdzību Datu valsts inspekcijā (<a href="https://www.dvi.gov.lv" target="_blank" rel="noopener">www.dvi.gov.lv</a>).</p>
+  <p>Jums ir tiesības piekļūt saviem datiem, tos labot vai dzēst, ierobežot vai iebilst pret apstrādi un uz datu pārnesamību. Lai īstenotu šīs tiesības, rakstiet <a href="mailto:info@miesnieku6.lv">info@miesnieku6.lv</a>. Jums ir arī tiesības iesniegt sūdzību Datu valsts inspekcijā (<a href="https://www.dvi.gov.lv" target="_blank" rel="noopener">www.dvi.gov.lv</a>).</p>
 
   <h2>8. Izmaiņas politikā</h2>
   <p>Mēs varam periodiski atjaunināt šo privātuma politiku. Aktuālā versija vienmēr ir pieejama šajā lapā.</p>
@@ -90,17 +90,17 @@ li{margin-bottom:6px}
 <div class="lang-block" data-block="en">
   <div class="eyebrow">Miesnieku iela 6</div>
   <h1>Privacy policy</h1>
-  <div class="updated">Last updated: 25 September 2026</div>
+  <div class="updated">Last updated: 18 December 2026</div>
 
   <h2>1. Data controller</h2>
-  <p>This website and the “Miesnieku iela 6” project are managed by [SIA — precizējams] (address: Miesnieku iela 6, Riga, LV-1050, Latvia; registration number to be confirmed). For data protection matters, contact <a href="mailto:[e-pasts — precizējams]">[e-pasts — precizējams]</a> or our contact person Aleksejs Halavins, tel. +371 29 205 417.</p>
+  <p>This website and the “Miesnieku iela 6” project are managed by SIA “Miesnieku 6” (registration No. 40103649773). For data protection matters, contact <a href="mailto:info@miesnieku6.lv">info@miesnieku6.lv</a> or our contact person Aleksejs Halavins, tel. +371 29 205 417.</p>
 
   <h2>2. What data we collect</h2>
-  <p>When you fill in the contact form, we receive the information you provide: your name, email address, phone number (if given) and the content of your message.</p>
+  <p>When you call or write to us, we receive the information you provide: your name, email address, phone number (if given) and the content of your message.</p>
 
   <h2>3. Why we process data</h2>
   <ul>
-    <li>to respond to your request and send the project investment memorandum;</li>
+    <li>to respond to your request and send information about the project;</li>
     <li>to arrange a meeting or presentation;</li>
     <li>to maintain communication about the project.</li>
   </ul>
@@ -112,12 +112,12 @@ li{margin-bottom:6px}
   <p>We keep the data for as long as necessary for communication, and no longer than 24 months after the last contact, unless the law requires otherwise.</p>
 
   <h2>6. Data sharing</h2>
-  <p>Contact-form data is processed on our behalf by our web-form service provider and website hosting provider (data processors). We do not sell your data or pass it to third parties for marketing.</p>
+  <p>Our e-mail and website hosting providers process data on our behalf (data processors). We do not sell your data or pass it to third parties for marketing. The map on the page is provided by OpenStreetMap, whose servers receive your IP address when it loads.</p>
 
   <div class="note">The website does not use tracking or marketing cookies. Your chosen language is stored in your browser (localStorage) for convenience only.</div>
 
   <h2>7. Your rights</h2>
-  <p>You have the right to access, rectify or erase your data, to restrict or object to processing, and to data portability. To exercise these rights, write to <a href="mailto:[e-pasts — precizējams]">[e-pasts — precizējams]</a>. You also have the right to lodge a complaint with the Data State Inspectorate of Latvia (<a href="https://www.dvi.gov.lv" target="_blank" rel="noopener">www.dvi.gov.lv</a>).</p>
+  <p>You have the right to access, rectify or erase your data, to restrict or object to processing, and to data portability. To exercise these rights, write to <a href="mailto:info@miesnieku6.lv">info@miesnieku6.lv</a>. You also have the right to lodge a complaint with the Data State Inspectorate of Latvia (<a href="https://www.dvi.gov.lv" target="_blank" rel="noopener">www.dvi.gov.lv</a>).</p>
 
   <h2>8. Changes to this policy</h2>
   <p>We may update this privacy policy from time to time. The current version is always available on this page.</p>
@@ -129,17 +129,17 @@ li{margin-bottom:6px}
 <div class="lang-block" data-block="ru">
   <div class="eyebrow">Miesnieku iela 6</div>
   <h1>Политика конфиденциальности</h1>
-  <div class="updated">Последнее обновление: 25 сентября 2026 г.</div>
+  <div class="updated">Последнее обновление: 18 декабря 2026 г.</div>
 
   <h2>1. Ответственный за обработку данных</h2>
-  <p>Этот сайт и проект «Miesnieku iela 6» управляются [SIA — precizējams] (адрес: Miesnieku iela 6, Рига, LV-1050, Латвия; регистрационный номер уточняется). По вопросам обработки данных пишите: <a href="mailto:[e-pasts — precizējams]">[e-pasts — precizējams]</a> или контактному лицу Алексею Халавину, тел. +371 29 205 417.</p>
+  <p>Этот сайт и проект «Miesnieku iela 6» управляются SIA “Miesnieku 6” (регистрационный № 40103649773). По вопросам обработки данных пишите: <a href="mailto:info@miesnieku6.lv">info@miesnieku6.lv</a> или контактному лицу Алексею Халавину, тел. +371 29 205 417.</p>
 
   <h2>2. Какие данные мы собираем</h2>
-  <p>При заполнении формы обратной связи мы получаем указанную вами информацию: имя и фамилию, адрес электронной почты, номер телефона (если указан) и текст сообщения.</p>
+  <p>Когда вы звоните или пишете нам, мы получаем указанную вами информацию: имя и фамилию, адрес электронной почты, номер телефона (если указан) и текст сообщения.</p>
 
   <h2>3. Цели обработки данных</h2>
   <ul>
-    <li>ответить на ваш запрос и выслать инвестиционный меморандум проекта;</li>
+    <li>ответить на ваш запрос и выслать информацию о проекте;</li>
     <li>договориться о встрече или презентации;</li>
     <li>поддерживать связь по проекту.</li>
   </ul>
@@ -151,12 +151,12 @@ li{margin-bottom:6px}
   <p>Мы храним данные столько, сколько необходимо для связи, и не дольше 24 месяцев после последнего контакта, если иное не требуется законом.</p>
 
   <h2>6. Передача данных</h2>
-  <p>Данные формы обрабатываются от нашего имени поставщиком сервиса веб-форм и хостинг-провайдером сайта (обработчики данных). Мы не продаём ваши данные и не передаём их третьим лицам в маркетинговых целях.</p>
+  <p>Данные обрабатывают от нашего имени поставщики услуг электронной почты и хостинга сайта (обработчики данных). Мы не продаём ваши данные и не передаём их третьим лицам в маркетинговых целях. Карту на странице предоставляет OpenStreetMap; при её загрузке серверы OpenStreetMap получают ваш IP-адрес.</p>
 
   <div class="note">Сайт не использует отслеживающие или маркетинговые файлы cookie. Выбранный язык сохраняется в вашем браузере (localStorage) только для удобства.</div>
 
   <h2>7. Ваши права</h2>
-  <p>Вы имеете право на доступ, исправление или удаление ваших данных, ограничение обработки или возражение против неё, а также на переносимость данных. Для реализации этих прав пишите на <a href="mailto:[e-pasts — precizējams]">[e-pasts — precizējams]</a>. Вы также вправе подать жалобу в Государственную инспекцию данных Латвии (<a href="https://www.dvi.gov.lv" target="_blank" rel="noopener">www.dvi.gov.lv</a>).</p>
+  <p>Вы имеете право на доступ, исправление или удаление ваших данных, ограничение обработки или возражение против неё, а также на переносимость данных. Для реализации этих прав пишите на <a href="mailto:info@miesnieku6.lv">info@miesnieku6.lv</a>. Вы также вправе подать жалобу в Государственную инспекцию данных Латвии (<a href="https://www.dvi.gov.lv" target="_blank" rel="noopener">www.dvi.gov.lv</a>).</p>
 
   <h2>8. Изменения политики</h2>
   <p>Мы можем периодически обновлять эту политику конфиденциальности. Актуальная версия всегда доступна на этой странице.</p>

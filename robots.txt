@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://halavinwww-tech.github.io/Miesnieku6/sitemap.xml
+Sitemap: https://miesnieku6.lv/sitemap.xml
